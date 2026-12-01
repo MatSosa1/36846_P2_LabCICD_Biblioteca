@@ -1,3 +1,5 @@
+import 'reflect-metadata';
+
 import { ValidationPipe } from '@nestjs/common/pipes/index.js';
 import { NestFactory } from '@nestjs/core';
 import { AppModule } from './app.module.js';
