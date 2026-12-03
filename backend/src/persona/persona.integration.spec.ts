@@ -73,7 +73,7 @@ describe('PersonaService - Integracion', () => {
     const dto = ejemplo();
     const resultado = await service.create(dto);
     const guardado = await repo.findOneBy({
-      id_persona: resultado.id_persona,
+      id_persona: "Hola",
     });
 
     expect(resultado.id_persona).toBeDefined();
