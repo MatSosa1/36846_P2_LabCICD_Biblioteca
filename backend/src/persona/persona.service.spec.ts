@@ -240,7 +240,7 @@ describe('PersonaService', () => {
     const id = 'uuid-123';
 
     const persona = {
-      id_persona: 'hola',
+      id_persona: id,
       nombres: 'Mateo',
       apellidos: 'Sosa',
       identificacion: '1234567890',
