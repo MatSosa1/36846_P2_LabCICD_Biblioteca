@@ -37,7 +37,7 @@ jobs:
         run: npm run lint
 
       - name: Pruebas unitarias con Vitest y cobertura
-        run: npx vitest run src/persona/persona.service.spec.ts --coverage
+        run: npm run test:unit
 
       - name: Compilar backend NestJS
         run: npm run build
