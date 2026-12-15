@@ -7,11 +7,17 @@ import {
   ParseUUIDPipe,
   Patch,
   Post,
+  UseGuards,
 } from '@nestjs/common';
 import { CreatePersonaDto } from './dto/create-persona.dto.js';
 import { UpdatePersonaDto } from './dto/update-persona.dto.js';
 import { PersonaService } from './persona.service.js';
+import { RolesGuard } from '../auth/roles.guard.js';
+import { JwtAuthGuard } from '../auth/jwt-auth.guard.js';
+import { Roles } from '../auth/roles.decorator.js';
 
+@UseGuards(JwtAuthGuard, RolesGuard)
+@Roles('ADMINISTRADOR')
 @Controller('persona')
 export class PersonaController {
   constructor(private readonly personaService: PersonaService) {}
